@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const SENTENCE =
-  "Add a visible ladder of free badges for 1, 3, 7, 14, and 30-day check-in streaks, with a one-tap mint on the check-in confirmation screen, so users keep returning to check in and mint again at each rung.";
+  "Give AgentQuest a free BNB Chain badge ladder for 1, 3, 7, 14, and 30-day streaks, minted in one tap on the check-in screen, so users get the first on day one without leaving it and always see a next rung close enough to return tomorrow.";
 
 function validate(sentence: string): void {
   const length = [...sentence].length;
