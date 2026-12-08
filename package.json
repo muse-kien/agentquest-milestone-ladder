@@ -1,0 +1,1 @@
+{"license":"MIT","name":"agentquest-milestone-ladder","private":true,"scripts":{"start":"node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
